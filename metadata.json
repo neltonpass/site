@@ -1,0 +1,6 @@
+{
+  "name": "Guia de Calculo: Integrais e Series",
+  "description": "Um portal de estudo completo, interativo e didatico sobre a Integral de Riemann, teoremas fundamentais e series numericas, incluindo resolucoes de exercicios e tutor com Inteligencia Artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
